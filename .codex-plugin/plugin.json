@@ -1,0 +1,46 @@
+{
+  "name": "sealroom",
+  "version": "1.0.0",
+  "description": "Share confidential documents through links you control, run data rooms, send files for signature, and see who read which page.",
+  "author": {
+    "name": "Sealroom",
+    "email": "hello@sealroom.com",
+    "url": "https://sealroom.com"
+  },
+  "homepage": "https://sealroom.com/mcp",
+  "repository": "https://github.com/sealroom/sealroom-mcp",
+  "license": "MIT",
+  "keywords": [
+    "data-room",
+    "virtual-data-room",
+    "document-sharing",
+    "due-diligence",
+    "e-signature",
+    "document-analytics",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Sealroom",
+    "shortDescription": "Secure document sharing and data rooms",
+    "longDescription": "Connect your Sealroom team to share documents through protected links, set up data rooms, send files for signature, see who read which page, and get answers that cite the document and page. Needs the Sealroom Business plan or higher.",
+    "developerName": "Sealroom",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://sealroom.com",
+    "privacyPolicyURL": "https://sealroom.com/legal/privacy-policy",
+    "termsOfServiceURL": "https://sealroom.com/legal/terms-of-service",
+    "defaultPrompt": [
+      "Who opened the Northwind deck this week, and which pages did they read?",
+      "Set up a data room for Northwind with a group for each bidder.",
+      "What do our documents say about the notice period? Quote the page."
+    ],
+    "brandColor": "#0F0E0D",
+    "composerIcon": "./icon.png",
+    "logo": "./icon.png",
+    "screenshots": []
+  }
+}

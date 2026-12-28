@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sealroom",
+  "version": "1.0.0",
+  "description": "Share confidential documents through links you control, run data rooms, send files for signature, and see who read which page.",
+  "author": {
+    "name": "Sealroom",
+    "email": "hello@sealroom.com",
+    "url": "https://sealroom.com"
+  },
+  "homepage": "https://sealroom.com/mcp",
+  "repository": "https://github.com/sealroom/sealroom-mcp",
+  "license": "MIT",
+  "keywords": [
+    "data-room",
+    "virtual-data-room",
+    "document-sharing",
+    "due-diligence",
+    "e-signature",
+    "document-analytics",
+    "mcp"
+  ]
+}

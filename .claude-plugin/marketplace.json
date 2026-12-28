@@ -1,0 +1,34 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "sealroom",
+  "description": "Sealroom's official plugin: the Sealroom MCP server.",
+  "owner": {
+    "name": "Sealroom",
+    "email": "hello@sealroom.com",
+    "url": "https://sealroom.com"
+  },
+  "plugins": [
+    {
+      "name": "sealroom",
+      "source": "./",
+      "description": "Share confidential documents through links you control, run data rooms, send files for signature, and see who read which page.",
+      "author": {
+        "name": "Sealroom",
+        "email": "hello@sealroom.com",
+        "url": "https://sealroom.com"
+      },
+      "homepage": "https://sealroom.com/mcp",
+      "repository": "https://github.com/sealroom/sealroom-mcp",
+      "license": "MIT",
+      "keywords": [
+        "data-room",
+        "virtual-data-room",
+        "document-sharing",
+        "due-diligence",
+        "e-signature",
+        "document-analytics",
+        "mcp"
+      ]
+    }
+  ]
+}

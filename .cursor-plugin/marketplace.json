@@ -1,0 +1,13 @@
+{
+  "name": "sealroom",
+  "owner": {
+    "name": "Sealroom"
+  },
+  "plugins": [
+    {
+      "name": "sealroom",
+      "source": "./",
+      "description": "Share confidential documents through links you control, run data rooms, send files for signature, and see who read which page."
+    }
+  ]
+}

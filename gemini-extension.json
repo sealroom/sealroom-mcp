@@ -1,0 +1,10 @@
+{
+  "name": "sealroom",
+  "version": "1.0.0",
+  "description": "Share confidential documents through links you control, run data rooms, send files for signature, and see who read which page.",
+  "mcpServers": {
+    "sealroom": {
+      "httpUrl": "https://mcp.sealroom.com/mcp"
+    }
+  }
+}

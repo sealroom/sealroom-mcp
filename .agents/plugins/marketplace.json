@@ -1,0 +1,20 @@
+{
+  "name": "sealroom",
+  "interface": {
+    "displayName": "Sealroom"
+  },
+  "plugins": [
+    {
+      "name": "sealroom",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sealroom/sealroom-mcp.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
