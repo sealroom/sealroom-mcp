@@ -2,7 +2,7 @@
 
 # Sealroom MCP Server
 
-Sealroom's official MCP server. [Sealroom](https://sealroom.com) is secure document sharing and virtual data rooms. Connect Claude, ChatGPT, Cursor or another MCP client to your team and ask it to:
+Sealroom's official MCP server. [Sealroom](https://sealroom.com) is a secure, AI-native alternative to DocSend and legacy data rooms, built to be run from your assistant. Connect Claude, ChatGPT, Cursor or another MCP client to your team and ask it to:
 
 - **Share a document**: make a link with a verified email, password, NDA, expiry date or watermark.
 - **Run a data room**: set up folders, groups and permissions, and handle questions and request lists.

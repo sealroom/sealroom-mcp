@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.sealroom/sealroom",
   "title": "Sealroom",
-  "description": "Share documents through controlled links, run data rooms, and see who read which page.",
+  "description": "Secure, AI-native document sharing and data rooms with e-signatures and page analytics.",
   "version": "1.0.0",
   "websiteUrl": "https://sealroom.com/mcp",
   "repository": {
